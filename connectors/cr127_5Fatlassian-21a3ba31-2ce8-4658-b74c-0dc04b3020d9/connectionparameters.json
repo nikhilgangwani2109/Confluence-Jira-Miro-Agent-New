@@ -1,0 +1,19 @@
+﻿{
+  "token": {
+    "type": "oauthSetting",
+    "oAuthSettings": {
+      "identityProvider": "oauth2pkcewithprm",
+      "redirectMode": "GlobalPerConnector",
+      "redirectUrl": "https://global.consent.azure-apim.net/redirect/cr127-5fatlassian-5f7d428ac1409f9158",
+      "properties": {
+        "IsFirstParty": "False",
+        "IsOnbehalfofLoginSupported": false
+      },
+      "customParameters": {
+        "ServerUrl": {
+          "value": "https://mcp.atlassian.com/v2/mcp"
+        }
+      }
+    }
+  }
+}

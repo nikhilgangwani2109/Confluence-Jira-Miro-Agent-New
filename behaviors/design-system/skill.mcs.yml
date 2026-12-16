@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: design-system
+  description: Turn files into a polished Confluence page. Use when the user wants to create, publish, generate, or write a Confluence page, Confluence doc, or wiki page from documents — PDFs, Word docx, PowerPoint pptx, markdown, SQL, code, CSV, or images. Runs a clarifying interview about title, space, parent page, and outline before creating anything.
+  schemaName: cr127_draft_MwmlUa.skill.design-system_L_r
+kind: InlineAgentSkill
+skillFolderName: design-system
+authoringSource: Upload

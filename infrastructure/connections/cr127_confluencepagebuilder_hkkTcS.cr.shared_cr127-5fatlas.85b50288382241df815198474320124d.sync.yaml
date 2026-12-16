@@ -1,0 +1,3 @@
+connectionReferences:
+  - connectionReferenceLogicalName: cr127_confluencepagebuilder_hkkTcS.cr.shared_cr127-5fatlas.85b50288382241df815198474320124d
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_cr127-5fatlassian-5f7d428ac1409f9158

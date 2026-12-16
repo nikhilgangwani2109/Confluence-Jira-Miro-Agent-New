@@ -1,0 +1,8 @@
+mcs.metadata:
+  componentName: Miro MCP Server — Miro MCP Server
+  description: Miro MCP Server to make it work in agent
+kind: McpTool
+authMode: Invoker
+connectionReference: cr127_confluencepagebuilder_hkkTcS.cr.shared_cr127-5fmiro-.b5cddb3cd6854d19ab8cde2bc35e07e2
+connectorId: /providers/Microsoft.PowerApps/apis/shared_cr127-5fmiro-20mcp-20server-5f050b3b5355280d68
+operationId: InvokeServer

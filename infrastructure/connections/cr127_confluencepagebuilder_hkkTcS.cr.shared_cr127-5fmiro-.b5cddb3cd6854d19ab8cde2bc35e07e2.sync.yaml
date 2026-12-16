@@ -1,0 +1,3 @@
+connectionReferences:
+  - connectionReferenceLogicalName: cr127_confluencepagebuilder_hkkTcS.cr.shared_cr127-5fmiro-.b5cddb3cd6854d19ab8cde2bc35e07e2
+    connectorId: /providers/Microsoft.PowerApps/apis/shared_cr127-5fmiro-20mcp-20server-5f7d428ac1409f9158

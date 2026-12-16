@@ -1,0 +1,21 @@
+﻿{
+  "connectorid": "21a3ba31-2ce8-4658-b74c-0dc04b3020d9",
+  "name": "cr127_5Fatlassian",
+  "displayname": "atlassian",
+  "description": "Atlassian MCP Server",
+  "connectorinternalid": "shared_cr127-5fatlassian-5f7d428ac1409f9158",
+  "openapidefinition": "connectors/cr127_5Fatlassian-21a3ba31-2ce8-4658-b74c-0dc04b3020d9/openapidefinition.json",
+  "connectionparameters": "connectors/cr127_5Fatlassian-21a3ba31-2ce8-4658-b74c-0dc04b3020d9/connectionparameters.json",
+  "connectionparametersets": null,
+  "policytemplateinstances": "connectors/cr127_5Fatlassian-21a3ba31-2ce8-4658-b74c-0dc04b3020d9/policytemplateinstances.json",
+  "iconbrandcolor": "#007ee5",
+  "iconblob": "connectors/cr127_5Fatlassian-21a3ba31-2ce8-4658-b74c-0dc04b3020d9/iconblob.png",
+  "connectortype": 1,
+  "statecode": 0,
+  "statuscode": 1,
+  "ismanaged": false,
+  "componentstate": 0,
+  "createdon": "2026-10-19T15:25:14Z",
+  "modifiedon": "2026-10-19T15:25:27Z",
+  "versionnumber": 12164099
+}

@@ -1,0 +1,7 @@
+mcs.metadata:
+  componentName: miro
+  description: Turn files into polished Miro board content. Use when the user wants to create, publish, generate, or write up a Miro board, diagram, document, or table from documents — PDFs, Word docx, PowerPoint pptx, markdown, SQL, code, CSV, or images. Runs a clarifying interview about board, location, and outline before creating anything.
+  schemaName: cr127_confluencepagebuilder_hkkTcS.skill.miro_Ao6
+kind: InlineAgentSkill
+skillFolderName: miro
+authoringSource: Upload
